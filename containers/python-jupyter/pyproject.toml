@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "<PROJECT_NAME_SNAKE>"
+dynamic = ["version"]
+description = "<DESCRIPTION>"
+authors = [
+    {name = "<AUTHOR>", email = "<EMAIL>"},
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "src"}
