@@ -34,6 +34,7 @@
             ]
         }
     },
+    "initializeCommand": "mkdir -p ${localWorkspaceFolder}/.cache && touch ${localWorkspaceFolder}/.cache/.bash_history && mkdir -p ${localEnv:HOME}/.ssh",
     "postCreateCommand": "[ ! -d .git ] && git init; python -m pip install -e . && pre-commit install && pre-commit install --hook-type commit-msg"
 }
 
